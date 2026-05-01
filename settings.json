@@ -1,0 +1,9 @@
+{
+  "effortLevel": "max",
+  "model": "opus[1m]",
+  "permissions": {
+    "allow": [
+      "Bash(*)"
+    ]
+  }
+}
